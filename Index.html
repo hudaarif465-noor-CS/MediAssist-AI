@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f8fc">
+    <meta name="description" content="MediAssist AI - Your personal health education and information assistant.">
+
+    <title>MediAssist AI | Smart Health Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div class="brand-text">
+                <h2>MediAssist <span>AI</span></h2>
+                <p>Smart Health Assistant</p>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="#" class="nav-link active" data-page="dashboard">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="chat">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>AI Health Chat</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="conditions">
+                    <i class="fa-solid fa-stethoscope"></i>
+                    <span>Disease Library</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="symptoms">
+                    <i class="fa-solid fa-notes-medical"></i>
+                    <span>Symptom Checker</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="medicines">
+                    <i class="fa-solid fa-pills"></i>
+                    <span>Medicine Library</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="tests">
+                    <i class="fa-solid fa-flask-vial"></i>
+                    <span>Medical Tests</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="saved">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>Saved Conditions</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="appointment">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Appointment Prep</span>
+                </a>
+
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>Health information is for educational purposes only.</p>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="icon-btn menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div>
+                    <h1 id="page-title">Dashboard</h1>
+                    <p class="topbar-subtitle">Your health information workspace</p>
+                </div>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button class="icon-btn" id="settings-btn" title="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+            </div>
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <section class="page active" id="dashboard">
+
+            <div class="welcome-banner">
+                <div>
+                    <span class="welcome-tag">WELCOME TO MEDIASSIST AI</span>
+                    <h2>Your Smart Health Information Assistant</h2>
+                    <p>
+                        Explore diseases, symptoms, medicines and medical tests
+                        through one health information platform.
+                    </p>
+
+                    <button class="primary-btn" data-go="chat">
+                        <i class="fa-solid fa-robot"></i>
+                        Ask Health Assistant
+                    </button>
+                </div>
+
+                <div class="welcome-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+            </div>
+
+
+            <div class="section-heading">
+                <div>
+                    <h2>Explore Health Features</h2>
+                    <p>Select a feature to get started.</p>
+                </div>
+            </div>
+
+
+            <div class="feature-grid">
+
+                <div class="feature-card" data-go="conditions">
+                    <div class="feature-icon purple">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3>Disease Library</h3>
+                    <p>Explore disease information, symptoms, causes and treatments.</p>
+                    <span>Explore Diseases <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+
+                <div class="feature-card" data-go="symptoms">
+                    <div class="feature-icon blue">
+                        <i class="fa-solid fa-notes-medical"></i>
+                    </div>
+                    <h3>Symptom Checker</h3>
+                    <p>Enter symptoms to explore potentially related conditions.</p>
+                    <span>Check Symptoms <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+
+                <div class="feature-card" data-go="medicines">
+                    <div class="feature-icon green">
+                        <i class="fa-solid fa-pills"></i>
+                    </div>
+                    <h3>Medicine Library</h3>
+                    <p>Learn about medicine uses, side effects and precautions.</p>
+                    <span>Explore Medicines <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+
+                <div class="feature-card" data-go="tests">
+                    <div class="feature-icon orange">
+                        <i class="fa-solid fa-flask-vial"></i>
+                    </div>
+                    <h3>Medical Tests</h3>
+                    <p>Explore medical tests, their purposes and preparation.</p>
+                    <span>Explore Tests <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+
+                <div class="feature-card" data-go="chat">
+                    <div class="feature-icon cyan">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3>AI Health Chat</h3>
+                    <p>Ask health-related educational questions.</p>
+                    <span>Start Chat <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+
+                <div class="feature-card" data-go="appointment">
+                    <div class="feature-icon pink">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h3>Appointment Prep</h3>
+                    <p>Prepare questions and important points for your doctor.</p>
+                    <span>Prepare Now <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI HEALTH CHAT -->
+        <section class="page" id="chat">
+
+            <div class="section-heading">
+                <div>
+                    <h2>AI Health Assistant</h2>
+                    <p>Ask questions about health conditions and general medical information.</p>
+                </div>
+            </div>
+
+            <div class="chat-container">
+
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message assistant-message">
+                        <div class="message-avatar">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <p>
+                                Hello! I am MediAssist AI. You can ask me
+                                general questions about diseases, symptoms
+                                and medicines.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="chat-form" id="chat-form">
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Ask a health-related question..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" class="primary-btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <div class="chat-suggestions">
+                    <button type="button" class="suggestion-btn">What is diabetes?</button>
+                    <button type="button" class="suggestion-btn">Common cold symptoms</button>
+                    <button type="button" class="suggestion-btn">What is CBC test?</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DISEASE LIBRARY -->
+        <section class="page" id="conditions">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Disease Library</h2>
+                    <p>Search and explore general information about health conditions.</p>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <i class="fa-solid fa-search"></i>
+                <input
+                    type="text"
+                    id="condition-search"
+                    placeholder="Search disease by name..."
+                >
+            </div>
+
+            <div class="category-filters" id="category-filters"></div>
+
+            <div class="condition-grid" id="condition-grid"></div>
+
+            <div id="condition-detail"></div>
+
+        </section>
+
+
+        <!-- SYMPTOM CHECKER -->
+        <section class="page" id="symptoms">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Symptom Checker</h2>
+                    <p>Explore conditions that may be associated with entered symptoms.</p>
+                </div>
+            </div>
+
+            <div class="form-card symptom-form">
+
+                <div class="form-group">
+                    <label for="symptom-input">Enter Your Symptoms</label>
+
+                    <textarea
+                        id="symptom-input"
+                        rows="5"
+                        placeholder="Example: headache, fever, cough, tiredness..."
+                    ></textarea>
+
+                    <small>Separate multiple symptoms with commas.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="symptom-duration">How long have you had these symptoms?</label>
+
+                    <select id="symptom-duration">
+                        <option value="Not specified">Select duration</option>
+                        <option value="Less than 24 hours">Less than 24 hours</option>
+                        <option value="1-3 days">1-3 days</option>
+                        <option value="4-7 days">4-7 days</option>
+                        <option value="More than a week">More than a week</option>
+                    </select>
+                </div>
+
+                <button class="primary-btn" id="check-symptoms">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Check Symptoms
+                </button>
+
+            </div>
+
+            <div id="symptom-result"></div>
+
+        </section>
+
+
+        <!-- MEDICINE LIBRARY -->
+        <section class="page" id="medicines">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Medicine Library</h2>
+                    <p>Search medicines to learn about their general uses and precautions.</p>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <i class="fa-solid fa-search"></i>
+                <input
+                    type="text"
+                    id="medicine-search"
+                    placeholder="Search medicine by name..."
+                >
+            </div>
+
+            <div class="medicine-grid" id="medicine-grid"></div>
+
+        </section>
+
+
+        <!-- MEDICAL TESTS LIBRARY -->
+        <section class="page" id="tests">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Medical Tests Library</h2>
+                    <p>
+                        Search medical tests and learn about their purpose,
+                        preparation and general result information.
+                    </p>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <i class="fa-solid fa-search"></i>
+                <input
+                    type="text"
+                    id="test-search"
+                    placeholder="Search medical test by name..."
+                >
+            </div>
+
+            <div class="medicine-grid" id="test-grid"></div>
+
+            <div id="test-detail"></div>
+
+        </section>
+
+
+        <!-- SAVED CONDITIONS -->
+        <section class="page" id="saved">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Saved Conditions</h2>
+                    <p>Your bookmarked health conditions.</p>
+                </div>
+            </div>
+
+            <div class="condition-grid" id="saved-grid"></div>
+
+        </section>
+
+
+        <!-- APPOINTMENT PREPARATION -->
+        <section class="page" id="appointment">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Appointment Preparation</h2>
+                    <p>Organize your health concerns before visiting a doctor.</p>
+                </div>
+            </div>
+
+            <div class="form-card">
+
+                <div class="form-group">
+                    <label for="appointment-topic">Describe your health concern</label>
+
+                    <textarea
+                        id="appointment-topic"
+                        rows="5"
+                        placeholder="Describe your symptoms or health concerns..."
+                    ></textarea>
+                </div>
+
+                <button class="primary-btn" id="prepare-btn">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    Prepare Appointment Notes
+                </button>
+
+                <div id="appointment-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SETTINGS MODAL -->
+        <div class="modal hidden" id="settings-modal">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2>Workspace Settings</h2>
+
+                    <button class="icon-btn" id="close-settings">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <p>Manage your MediAssist AI workspace preferences.</p>
+
+                <div class="settings-option">
+                    <span>Dark Mode</span>
+                    <button class="secondary-btn" id="modal-theme-toggle">
+                        Toggle Theme
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- TOAST -->
+        <div class="toast" id="toast"></div>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

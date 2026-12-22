@@ -1,0 +1,7 @@
+
+POST http://localhost:5000/api/ai/chat
+Content-Type: application/json
+
+{
+    "message": "Explain diabetes, its common symptoms, causes, and medical tests in simple English."
+}
